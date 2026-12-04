@@ -1,4 +1,7 @@
-# FS
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="FS: A counter app with Google sign-in, on the MERN stack." src=".github/readme/hero-light.svg">
+</picture>
 
 Full-stack practice app: **counterApp**, a per-user counter behind Google sign-in.
 
